@@ -11,6 +11,7 @@ email
 ## Capstone Design (CCC-410)
 ### Design Ideas
 Idea 1
+
 Idea 2
 
 
